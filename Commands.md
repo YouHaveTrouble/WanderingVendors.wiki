@@ -1,9 +1,30 @@
-There is currently only one command.
 
-`/wanderingtraders give`
+`/wanderingtraders`
 
-Usage: /wanderingtraders give <name_of_trade> <result/ingridient1/ingridient2>
-
-Command used to give yourself respective item of the specified trade for debug purposes.
+Displays plugin branding.
 
 permission: `wanderingvendors.command`
+
+***
+
+`/wanderingtraders createtrade`
+
+Opens a GUI trade creator.
+
+permission: `wanderingvendors.command.createtrade`
+
+***
+
+`/wanderingtraders trades`
+
+Opens a GUI with the list of all saved trades.
+
+permission: `wanderingvendors.command.trades`
+
+***
+
+`/wanderingtraders reload`
+
+Reloads plugin config.
+
+permission: `wanderingvendors.command.reload`
