@@ -11,4 +11,4 @@ Trades on traveling merchant will be limited to amount set in **max-trades**. Tr
 
 **enabled: false**
 
-Wandering traders will always have te same stock of all items set in config.
+Wandering traders will always have te same stock of all trades set by you.
